@@ -1,0 +1,125 @@
+:root {
+  --template-bg: rgba(255, 255, 255, 0.06);
+  --template-border: rgba(255, 255, 255, 0.14);
+  --template-shadow: 0 22px 60px rgba(0, 0, 0, 0.4);
+}
+
+.page {
+  min-height: 100svh;
+  padding: 60px 16px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: radial-gradient(circle at top, rgba(255, 255, 255, 0.06), transparent 55%),
+    radial-gradient(circle at bottom, rgba(255, 255, 255, 0.04), transparent 55%);
+}
+
+.header {
+  max-width: 740px;
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.heading {
+  font-size: 2.75rem;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+}
+
+.subhead {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.grid {
+  width: min(1120px, 100%);
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px 20px 18px;
+  border-radius: 18px;
+  border: 1px solid var(--template-border);
+  background: var(--template-bg);
+  box-shadow: var(--template-shadow);
+  transition: transform 180ms ease, border-color 180ms ease, background 180ms ease, box-shadow 180ms ease;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+}
+
+.card:hover,
+.card:focus-visible {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.11);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+}
+
+.icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #dbeafe;
+}
+
+.icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.description {
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.arrow {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.5);
+  transition: transform 180ms ease, color 180ms ease;
+}
+
+.card:hover .arrow,
+.card:focus-visible .arrow {
+  transform: translateX(4px);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width: 520px) {
+  .page {
+    padding: 50px 12px 60px;
+  }
+
+  .heading {
+    font-size: 2.25rem;
+  }
+}

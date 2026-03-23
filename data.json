@@ -1,0 +1,141 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Alice Smith",
+      "email": "alice@example.com",
+      "role": "Admin",
+      "status": "Active"
+    },
+    {
+      "id": "2",
+      "name": "John Doe",
+      "email": "john@example.com",
+      "role": "User",
+      "status": "Active"
+    },
+    {
+      "id": "3",
+      "name": "Sarah Lee",
+      "email": "sarah@example.com",
+      "role": "User",
+      "status": "Inactive"
+    },
+    {
+      "id": "4",
+      "name": "Michael Brown",
+      "email": "mike@example.com",
+      "role": "Creator",
+      "status": "Active"
+    },
+    {
+      "id": "5",
+      "name": "Emma Wilson",
+      "email": "emma@example.com",
+      "role": "User",
+      "status": "Active"
+    },
+    {
+      "id": "6",
+      "name": "James Taylor",
+      "email": "james@example.com",
+      "role": "User",
+      "status": "Inactive"
+    },
+    {
+      "id": "7",
+      "name": "Olivia Johnson",
+      "email": "olivia@example.com",
+      "role": "Creator",
+      "status": "Active"
+    },
+    {
+      "id": "8",
+      "name": "William Davies",
+      "email": "william@example.com",
+      "role": "User",
+      "status": "Active"
+    },
+    {
+      "id": "9",
+      "name": "Sophia Miller",
+      "email": "sophia@example.com",
+      "role": "Admin",
+      "status": "Active"
+    },
+    {
+      "name": "sourav singh ",
+      "email": "souravsingh00@gmail.com",
+      "role": "User",
+      "status": "Active",
+      "id": "1773381999071"
+    }
+  ],
+  "projects": [
+    {
+      "id": "101",
+      "name": "Virtual Showroom",
+      "type": "3D WebGL",
+      "lastUpdated": "Today, 2:30 PM",
+      "status": "Live"
+    },
+    {
+      "id": "102",
+      "name": "Product Configurator",
+      "type": "Three.js",
+      "lastUpdated": "Yesterday",
+      "status": "Draft"
+    },
+    {
+      "id": "103",
+      "name": "Game Assets Pack",
+      "type": "GLTF",
+      "lastUpdated": "Mar 10, 2026",
+      "status": "Archived"
+    },
+    {
+      "id": "104",
+      "name": "Architectural Viz",
+      "type": "Unreal",
+      "lastUpdated": "2 days ago",
+      "status": "Live"
+    },
+    {
+      "id": "105",
+      "name": "Character Models",
+      "type": "FBX",
+      "lastUpdated": "1 week ago",
+      "status": "Live"
+    }
+  ],
+  "files": [
+    {
+      "id": "201",
+      "name": "model-a.glb",
+      "size": "12.4 MB",
+      "type": "3D Model",
+      "uploadedAt": "12 mins ago"
+    },
+    {
+      "id": "202",
+      "name": "texture-pack.zip",
+      "size": "104.2 MB",
+      "type": "Archive",
+      "uploadedAt": "Yesterday"
+    },
+    {
+      "id": "203",
+      "name": "hero-bg.mp4",
+      "size": "54.1 MB",
+      "type": "Video",
+      "uploadedAt": "2 days ago"
+    },
+    {
+      "id": "204",
+      "name": "environment.hdr",
+      "size": "8.2 MB",
+      "type": "Asset",
+      "uploadedAt": "3 days ago"
+    }
+  ]
+}
